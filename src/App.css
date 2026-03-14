@@ -1,0 +1,65 @@
+body{
+font-family:Arial;
+background:linear-gradient(135deg,#ffecd2,#fcb69f);
+text-align:center;
+}
+
+.container{
+width:700px;
+margin:auto;
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.table{
+width:100%;
+border-collapse:collapse;
+margin-top:20px;
+}
+
+.table th{
+background:#ff6b6b;
+color:white;
+padding:10px;
+}
+
+.table td{
+border:1px solid #ddd;
+padding:10px;
+}
+
+.table tr:nth-child(even){
+background:#f2f2f2;
+}
+
+button{
+padding:8px 12px;
+background:#ff6b6b;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+button:hover{
+background:#ff3b3b;
+}
+
+.cartBtn{
+background:#4CAF50;
+}
+
+.homeBtn{
+font-size:18px;
+padding:10px 20px;
+background:#4CAF50;
+}
+
+input{
+display:block;
+margin:10px auto;
+padding:8px;
+width:220px;
+}
